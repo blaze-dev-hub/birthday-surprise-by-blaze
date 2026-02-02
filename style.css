@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(to bottom, #000, #1a001a);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial;
+  overflow: hidden;
+  color: white;
+}
+
+/* Message Text */
+.message {
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 40px;
+  animation: fadeIn 2s ease;
+}
+
+/* Cake Area */
+.cake-area {
+  position: relative;
+  width: 200px;
+  height: 250px;
+}
+
+/* Cake Base */
+.cake-base {
+  width: 200px;
+  height: 80px;
+  background: chocolate;
+  border-radius: 15px;
+  position: absolute;
+  bottom: 0;
+  opacity: 0;
+  transform: scaleX(0);
+}
+
+/* Cream Layer */
+.cake-cream {
+  width: 200px;
+  height: 40px;
+  background: pink;
+  border-radius: 15px;
+  position: absolute;
+  bottom: 60px;
+  opacity: 0;
+  transform: scaleX(0);
+}
+
+/* Candle */
+.candle {
+  width: 20px;
+  height: 60px;
+  background: white;
+  position: absolute;
+  bottom: 100px;
+  left: 90px;
+  border-radius: 5px;
+  opacity: 0;
+}
+
+/* Flame */
+.flame {
+  width: 15px;
+  height: 20px;
+  background: gold;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 155px;
+  left: 92px;
+  opacity: 0;
+  animation: flicker 0.5s infinite alternate;
+}
+
+/* Final Text */
+.final-text {
+  margin-top: 40px;
+  font-size: 40px;
+  color: hotpink;
+  opacity: 0;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes flicker {
+  from { transform: scale(1); }
+  to { transform: scale(1.3); }
+}
